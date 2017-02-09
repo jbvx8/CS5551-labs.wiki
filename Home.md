@@ -5,4 +5,5 @@ Class ID: 3 <br>
 Spring 2017 <br><br>
 
 [Lab 1](https://github.com/jbvx8/CS5551-labs/wiki/Lab-1)<br>
-[Lab 2](https://github.com/jbvx8/CS5551-labs/wiki/Lab-2)
+[Lab 2](https://github.com/jbvx8/CS5551-labs/wiki/Lab-2)<br>
+[Lab 3](https://github.com/jbvx8/CS5551-labs/wiki/Lab-3)
