@@ -12,4 +12,8 @@ If login fails, an error is shown:<br>
 If the register button is pressed instead of the login button, the user is brought to the registration screen:<br>
 ![](https://github.com/jbvx8/CS5551-labs/blob/master/Documentation/Lab4-register.png)<br><br>
 
-As long as a value is entered in each field, the user will then be brought to the main app screen.
+As long as a value is entered in each field, the user will then be brought to the main app screen.  They are also brought to the main app screen after successful login.  I used Google's Knowledge Graph Search and returned the detailed description of the search term:<br>
+![](https://github.com/jbvx8/CS5551-labs/blob/master/Documentation/Lab4-main.png)<br><br>
+
+Results after hitting the SEARCH button:<br>
+![](https://github.com/jbvx8/CS5551-labs/blob/master/Documentation/Lab4-results.png)<br>
