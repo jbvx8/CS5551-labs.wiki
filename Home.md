@@ -8,3 +8,4 @@ Spring 2017 <br><br>
 [Lab 2](https://github.com/jbvx8/CS5551-labs/wiki/Lab-2)<br>
 [Lab 3](https://github.com/jbvx8/CS5551-labs/wiki/Lab-3)<br>
 [Lab 4](https://github.com/jbvx8/CS5551-labs/wiki/Lab-4)<br>
+[Lab 5](https://github.com/jbvx8/CS5551-labs/wiki/Lab-5)<br>
